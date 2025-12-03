@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 100px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar ul li a {
+    font-size: 25px;
+    color: rgb(32, 25, 25);
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    color: pink;
+}
+
+.icon {
+    font-size: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.icon .gizli {
+    display: none;
+}
+
+.icon span {
+    color: red;
+}
+
+.Hero {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    background-image: url("/assets/image/hero-2.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.flowers {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    font-family: "Libre Baskerville";
+}
+
+.text {
+    width: 30%;
+    margin-top: 20%;
+}
+
+.flowers span {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.flowers h2 {
+    color: #111111;
+    font-size: 43px;
+    line-height: 60px;
+    margin-bottom: 28px;
+    position: relative;
+}
+
+.shop {
+    width: 40%;
+    background-color: #F45D96;
+    color: white;
+    font-size: 15px;
+    padding: 14px 25px;
+    border-radius: 50px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.herocontain {
+    font-size: x-large;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+
+}
+
+.herocontain h2 {
+    width: 12%;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29px;
+    color: #111111;
+}
+
+.herocontain img {
+    width: 12%;
+    float: left;
+    margin-right: 32px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.category {
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.flower,
+.succulent,
+.cactus,
+.funiture {
+    width: 22%;
+    height: 440px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.flowertext,
+.succulenttext,
+.cactustext,
+.funituretext {
+    width: 70%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px 10px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 18px;
+}
+
+.flower {
+    background-image: url("/assets/image/categories-1.jpg");
+}
+
+.succulent {
+    background-image: url("/assets/image/categories-2.jpg");
+}
+
+.cactus {
+    background-image: url("/assets/image/categories-3.jpg");
+}
+
+.funiture {
+    background-image: url("/assets/image/categories-4.jpg");
+}
+
+.florist {
+    width: 100%;
+    margin-top: 80px;
+}
+
+.blog-section {
+    width: 85%;
+    margin: auto;
+}
+
+.blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blog-header h2 {
+    font-size: 46px;
+    font-weight: 600;
+}
+
+.view-btn {
+    border: 2px solid #F45D96;
+    padding: 10px 24px;
+    border-radius: 30px;
+    background: transparent;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.blog-cards {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.card {
+    width: 32%;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0px 4px 22px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.category-tag {
+    background: #000;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    width: fit-content;
+    padding: 6px 14px;
+    margin: -16px auto 10px auto;
+}
+
+.card-content {
+    padding: 15px 20px 28px;
+    text-align: center;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+.card-content p {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #444;
+}
+
+.date {
+    font-size: 13px;
+    color: #777;
+    margin-top: 16px;
+}
+
+.bussines {
+    width: 100%;
+    height: 700px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.bussinesimg img {
+    width: 60px;
+}
+
+.bussines p {
+    max-width: 900px;
+    font-size: 22px;
+    line-height: 1.6;
+    font-style: italic;
+    color: #444;
+}
+
+.bussines h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+}
+
+.bussines span {
+    font-size: 14px;
+    color: #808080;
+    letter-spacing: 1px;
+}
+
+footer {
+    width: 100%;
+    background-color: #fff;
+    padding: 25px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.end p {
+    font-size: 15px;
+    color: #333;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.end p i {
+    color: #F45D96;
+    margin: 0 5px;
+}
+
+@media screen and (min-width:300px) and (max-width:576px) {
+    .navbar ul {
+        display: none;
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .icon .gizli {
+        display: block;
+    }
+}
+
+@media screen and (min-width:576px) and (max-width:900px) {
+    .navbar ul {
+        display: none;
+    }
+
+    .icon {
+        display: none;
+    }
+
+    .icon .gizli {
+        display: block;
+    }
+}
