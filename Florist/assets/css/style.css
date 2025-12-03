@@ -336,30 +336,166 @@ footer {
     margin: 0 5px;
 }
 
-@media screen and (min-width:300px) and (max-width:576px) {
-    .navbar ul {
+@media screen and (max-width: 576px) {
+
+    .container {
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    .navbar ul,
+    .icon p,
+    .icon span,
+    .icon .fa-magnifying-glass,
+    .icon .fa-heart,
+    .icon .fa-bag-shopping {
         display: none;
     }
 
     .icon {
-        display: none;
+        display: flex;
     }
 
     .icon .gizli {
         display: block;
+        font-size: 30px;
+    }
+
+
+    .Hero {
+        height: 500px;
+        text-align: center;
+    }
+
+    .flowers {
+        justify-content: center;
+    }
+
+    .text {
+        width: 90%;
+        margin-top: 0;
+    }
+
+    .shop {
+        width: 60%;
+    }
+
+
+    .herocontain {
+        flex-direction: column;
+        height: auto;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .herocontain img {
+        width: 50px;
+        margin: auto;
+    }
+
+
+    .category {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .flower,
+    .succulent,
+    .cactus,
+    .funiture {
+        width: 90%;
+        height: 300px;
+    }
+
+
+    .blog-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+
+    .bussines p {
+        font-size: 18px;
+        width: 95%;
+    }
+
+    footer p {
+        font-size: 12px;
     }
 }
+@media screen and (min-width: 576px) and (max-width: 900px) {
 
-@media screen and (min-width:576px) and (max-width:900px) {
     .navbar ul {
         display: none;
     }
 
-    .icon {
+    .icon p,
+    .icon span,
+    .icon .fa-magnifying-glass {
         display: none;
+    }
+
+    .icon {
+        display: flex;
+        gap: 15px;
     }
 
     .icon .gizli {
         display: block;
+        font-size: 28px;
+    }
+
+
+    .Hero {
+        height: 600px;
+        text-align: center;
+    }
+
+    .text {
+        width: 60%;
+        margin-top: 10%;
+    }
+
+    .herocontain {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 20px;
+    }
+
+    .herocontain div {
+        width: 45%;
+        text-align: center;
+    }
+
+
+    .category {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .flower,
+    .succulent,
+    .cactus,
+    .funiture {
+        width: 45%;
+        height: 340px;
+    }
+
+
+    .blog-cards {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .card {
+        width: 48%;
+    }
+
+    .bussines p {
+        width: 80%;
     }
 }
